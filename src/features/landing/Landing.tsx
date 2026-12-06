@@ -53,7 +53,7 @@ export default function Landing() {
     };
   }, [mobileMenuOpen]);
 
-  const BETADROP_URL = 'https://betadrop.app/i/uSrcmd';
+  const BETADROP_URL = 'https://betadrop.app/i/8SHUbP';
 
   const downloadApk = () => {
     window.open(BETADROP_URL, '_blank', 'noopener,noreferrer');
@@ -606,7 +606,7 @@ export default function Landing() {
                   Scan with your phone camera
                 </p>
                 <p className="mt-0.5 text-[11px] text-slate-400">
-                  Direct install via Betadrop · betadrop.app/i/uSrcmd
+                  Direct install via Betadrop · betadrop.app/i/8SHUbP
                 </p>
               </a>
             </div>
